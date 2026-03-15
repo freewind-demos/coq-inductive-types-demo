@@ -1,0 +1,244 @@
+DIGEST c1e6eef20b7850cde9f3ff45d3e02223
+Fdemo
+R56:60 Stdlib.Arith.Arith <> <> lib
+ind 129:134 <> mybool
+constr 149:154 <> mytrue
+constr 169:175 <> myfalse
+R158:163 demo <> mybool:1 ind
+R179:184 demo <> mybool:1 ind
+scheme 129:134 <> mybool_rect
+scheme 129:134 <> mybool_ind
+scheme 129:134 <> mybool_rec
+scheme 129:134 <> mybool_sind
+def 230:235 <> mynegb
+R242:247 demo <> mybool ind
+binder 238:238 <> b:3
+R252:257 demo <> mybool ind
+R270:270 demo <> b:3 var
+R281:286 demo <> mytrue constr
+R291:297 demo <> myfalse constr
+R303:309 demo <> myfalse constr
+R314:319 demo <> mytrue constr
+R337:342 demo <> mynegb def
+R344:349 demo <> mytrue constr
+R376:381 demo <> mynegb def
+R383:389 demo <> myfalse constr
+ind 460:462 <> day
+constr 477:482 <> monday
+constr 497:503 <> tuesday
+constr 517:525 <> wednesday
+constr 537:544 <> thursday
+constr 557:562 <> friday
+constr 577:584 <> saturday
+constr 597:602 <> sunday
+R489:491 demo <> day:5 ind
+R509:511 demo <> day:5 ind
+R529:531 demo <> day:5 ind
+R549:551 demo <> day:5 ind
+R569:571 demo <> day:5 ind
+R589:591 demo <> day:5 ind
+R609:611 demo <> day:5 ind
+scheme 460:462 <> day_rect
+scheme 460:462 <> day_ind
+scheme 460:462 <> day_rec
+scheme 460:462 <> day_sind
+def 666:677 <> next_workday
+R684:686 demo <> day ind
+binder 680:680 <> d:7
+R691:693 demo <> day ind
+R706:706 demo <> d:7 var
+R717:722 demo <> monday constr
+R730:736 demo <> tuesday constr
+R742:748 demo <> tuesday constr
+R755:763 demo <> wednesday constr
+R769:777 demo <> wednesday constr
+R782:789 demo <> thursday constr
+R795:802 demo <> thursday constr
+R808:813 demo <> friday constr
+R819:824 demo <> friday constr
+R832:837 demo <> monday constr
+R881:888 demo <> saturday constr
+R894:899 demo <> monday constr
+R905:910 demo <> sunday constr
+R918:923 demo <> monday constr
+R941:952 demo <> next_workday def
+R954:959 demo <> friday constr
+ind 1054:1059 <> my_nat
+constr 1074:1077 <> my_O
+constr 1092:1095 <> my_S
+R1081:1086 demo <> my_nat:9 ind
+R1105:1108 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1099:1104 demo <> my_nat:9 ind
+R1109:1114 demo <> my_nat:9 ind
+scheme 1054:1059 <> my_nat_rect
+scheme 1054:1059 <> my_nat_ind
+scheme 1054:1059 <> my_nat_rec
+scheme 1054:1059 <> my_nat_sind
+def 1146:1152 <> my_plus
+R1161:1166 demo <> my_nat ind
+binder 1155:1155 <> n:11
+binder 1157:1157 <> m:12
+R1171:1176 demo <> my_nat ind
+R1189:1189 demo <> n:11 var
+R1200:1203 demo <> my_O constr
+R1208:1208 demo <> m:12 var
+R1214:1217 demo <> my_S constr
+R1225:1228 demo <> my_S constr
+R1231:1237 demo <> my_plus:13 def
+R1242:1242 demo <> m:12 var
+def 1301:1313 <> my_nat_to_nat
+R1320:1325 demo <> my_nat ind
+binder 1316:1316 <> n:15
+R1330:1332 Corelib.Init.Datatypes <> nat ind
+R1345:1345 demo <> n:15 var
+R1356:1359 demo <> my_O constr
+R1364:1364 Corelib.Init.Datatypes <> O constr
+R1370:1373 demo <> my_S constr
+R1381:1381 Corelib.Init.Datatypes <> S constr
+R1384:1396 demo <> my_nat_to_nat:16 def
+R1418:1430 demo <> my_nat_to_nat def
+R1433:1439 demo <> my_plus def
+R1442:1445 demo <> my_S constr
+R1448:1451 demo <> my_S constr
+R1453:1456 demo <> my_O constr
+R1461:1464 demo <> my_S constr
+R1466:1469 demo <> my_O constr
+ind 1538:1542 <> btree
+constr 1569:1572 <> leaf
+constr 1593:1596 <> node
+binder 1545:1545 <> A:18
+R1577:1580 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1576:1576 demo <> A:18 var
+R1581:1585 demo <> btree:19 ind
+R1587:1587 demo <> A:18 var
+R1607:1610 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1600:1604 demo <> btree:19 ind
+R1606:1606 demo <> A:18 var
+R1618:1621 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1611:1615 demo <> btree:19 ind
+R1617:1617 demo <> A:18 var
+R1622:1626 demo <> btree:19 ind
+R1628:1628 demo <> A:18 var
+scheme 1538:1542 <> btree_rect
+scheme 1538:1542 <> btree_ind
+scheme 1538:1542 <> btree_rec
+scheme 1538:1542 <> btree_sind
+def 1660:1665 <> height
+binder 1668:1668 <> A:21
+R1683:1687 demo <> btree ind
+R1689:1689 demo <> A:21 var
+binder 1679:1679 <> t:22
+R1694:1696 Corelib.Init.Datatypes <> nat ind
+R1709:1709 demo <> t:22 var
+R1720:1723 demo <> leaf constr
+R1738:1741 demo <> node constr
+R1777:1779 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1752:1754 Corelib.Init.Peano <> max abbrev
+R1757:1762 demo <> height:23 def
+R1768:1773 demo <> height:23 def
+def 1814:1824 <> sample_tree
+R1828:1832 demo <> btree ind
+R1834:1836 Corelib.Init.Datatypes <> nat ind
+R1843:1846 demo <> node constr
+R1848:1850 Corelib.Init.Datatypes <> nat ind
+R1853:1856 demo <> leaf constr
+R1858:1860 Corelib.Init.Datatypes <> nat ind
+R1866:1869 demo <> node constr
+R1871:1873 Corelib.Init.Datatypes <> nat ind
+R1876:1879 demo <> leaf constr
+R1881:1883 Corelib.Init.Datatypes <> nat ind
+R1889:1892 demo <> leaf constr
+R1894:1896 Corelib.Init.Datatypes <> nat ind
+R1912:1917 demo <> height def
+R1919:1929 demo <> sample_tree def
+ind 2001:2007 <> my_list
+constr 2034:2036 <> nil
+constr 2054:2057 <> cons
+binder 2010:2010 <> A:25
+R2040:2046 demo <> my_list:26 ind
+R2048:2048 demo <> A:25 var
+R2062:2065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2061:2061 demo <> A:25 var
+R2075:2078 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2066:2072 demo <> my_list:26 ind
+R2074:2074 demo <> A:25 var
+R2079:2085 demo <> my_list:26 ind
+R2087:2087 demo <> A:25 var
+scheme 2001:2007 <> my_list_rect
+scheme 2001:2007 <> my_list_ind
+scheme 2001:2007 <> my_list_rec
+scheme 2001:2007 <> my_list_sind
+def 2119:2127 <> my_length
+binder 2130:2130 <> A:28
+R2145:2151 demo <> my_list ind
+R2153:2153 demo <> A:28 var
+binder 2141:2141 <> l:29
+R2158:2160 Corelib.Init.Datatypes <> nat ind
+R2173:2173 demo <> l:29 var
+R2184:2186 demo <> nil constr
+R2199:2202 demo <> cons constr
+R2214:2214 Corelib.Init.Datatypes <> S constr
+R2217:2225 demo <> my_length:30 def
+def 2267:2275 <> my_append
+binder 2278:2278 <> A:32
+R2297:2303 demo <> my_list ind
+R2305:2305 demo <> A:32 var
+binder 2289:2290 <> l1:33
+binder 2292:2293 <> l2:34
+R2310:2316 demo <> my_list ind
+R2318:2318 demo <> A:32 var
+R2331:2332 demo <> l1:33 var
+R2343:2345 demo <> nil constr
+R2352:2353 demo <> l2:34 var
+R2359:2362 demo <> cons constr
+R2375:2378 demo <> cons constr
+R2380:2380 demo <> A:32 var
+R2385:2393 demo <> my_append:35 def
+R2399:2400 demo <> l2:34 var
+def 2422:2429 <> my_list1
+R2434:2437 demo <> cons constr
+R2439:2441 Corelib.Init.Datatypes <> nat ind
+R2446:2449 demo <> cons constr
+R2451:2453 Corelib.Init.Datatypes <> nat ind
+R2458:2461 demo <> cons constr
+R2463:2465 Corelib.Init.Datatypes <> nat ind
+R2470:2472 demo <> nil constr
+R2474:2476 Corelib.Init.Datatypes <> nat ind
+def 2493:2500 <> my_list2
+R2505:2508 demo <> cons constr
+R2510:2512 Corelib.Init.Datatypes <> nat ind
+R2517:2520 demo <> cons constr
+R2522:2524 Corelib.Init.Datatypes <> nat ind
+R2529:2531 demo <> nil constr
+R2533:2535 Corelib.Init.Datatypes <> nat ind
+R2549:2557 demo <> my_length def
+R2559:2566 demo <> my_list1 def
+R2586:2594 demo <> my_length def
+R2597:2605 demo <> my_append def
+R2616:2623 demo <> my_list2 def
+R2607:2614 demo <> my_list1 def
+ind 2684:2690 <> is_even
+constr 2713:2718 <> even_0
+constr 2736:2742 <> even_SS
+R2697:2700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2694:2696 Corelib.Init.Datatypes <> nat ind
+R2722:2728 demo <> is_even:37 ind
+R2757:2759 Corelib.Init.Datatypes <> nat ind
+binder 2753:2753 <> n:39
+R2771:2774 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2762:2768 demo <> is_even:37 ind
+R2770:2770 demo <> n:39 var
+R2775:2781 demo <> is_even:37 ind
+R2784:2784 Corelib.Init.Datatypes <> S constr
+R2787:2787 Corelib.Init.Datatypes <> S constr
+R2789:2789 demo <> n:39 var
+scheme 2684:2690 <> is_even_ind
+scheme 2684:2690 <> is_even_sind
+prf 2826:2837 <> four_is_even
+R2841:2847 demo <> is_even ind
+R2867:2873 demo <> even_SS constr
+R2867:2873 demo <> even_SS constr
+R2884:2890 demo <> even_SS constr
+R2884:2890 demo <> even_SS constr
+R2901:2906 demo <> even_0 constr
+R2901:2906 demo <> even_0 constr
